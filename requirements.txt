@@ -1,6 +1,5 @@
 fastapi
-supabase
-pydantic
-pyjwt
-python-dotenv
 uvicorn
+supabase
+python-dotenv
+pymongo
